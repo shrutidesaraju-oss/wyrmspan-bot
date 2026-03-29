@@ -1,0 +1,14 @@
+.DS_Store
+
+__pycache__/
+
+
+# Includes app secrets
+config.py
+
+# seen/sent email IDs
+seen_email_ids.txt
+sent_email_ids.txt
+
+bot.log
+
